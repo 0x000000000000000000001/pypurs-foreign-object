@@ -1,0 +1,75 @@
+package:
+  name: foreign-object
+  dependencies:
+    - arrays
+    - foldable-traversable
+    - functions
+    - gen
+    - lists
+    - maybe
+    - prelude
+    - st
+    - tailrec
+    - tuples
+    - typelevel-prelude
+    - unfoldable
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - effect
+      - either
+      - exceptions
+      - minibench
+      - ordered-collections
+      - partial
+      - quickcheck
+      - refs
+      - transformers
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    functions:
+      git: "https://github.com/0x000000000000000000001/pypurs-functions.git"
+      ref: "main"
+    ordered-collections:
+      git: "https://github.com/0x000000000000000000001/pypurs-ordered-collections.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    quickcheck:
+      git: "https://github.com/0x000000000000000000001/pypurs-quickcheck.git"
+      ref: "main"
+    refs:
+      git: "https://github.com/0x000000000000000000001/pypurs-refs.git"
+      ref: "main"
+    st:
+      git: "https://github.com/0x000000000000000000001/pypurs-st.git"
+      ref: "main"
+    unfoldable:
+      git: "https://github.com/0x000000000000000000001/pypurs-unfoldable.git"
+      ref: "main"
